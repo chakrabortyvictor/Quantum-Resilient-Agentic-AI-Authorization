@@ -1,0 +1,2 @@
+streamlit>=1.40,<2
+dilithium-py==1.4.0
